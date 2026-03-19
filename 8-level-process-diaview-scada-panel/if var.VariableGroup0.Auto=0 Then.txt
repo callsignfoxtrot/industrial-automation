@@ -1,0 +1,7 @@
+if var.VariableGroup0.Auto=0 Then
+   	var.VariableGroup0.Auto=2
+	AM.content="Manual"
+elseif var.VariableGroup0.Auto=2 Then
+		var.VariableGroup0.Auto=0
+	AM.content="Auto"
+End if

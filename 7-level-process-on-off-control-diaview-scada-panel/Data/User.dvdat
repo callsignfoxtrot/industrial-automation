@@ -1,0 +1,54 @@
+﻿{
+  "Users": [
+    {
+      "UniqueIdentifier": 1,
+      "Iscoded": false,
+      "AutoLogoffTime": 0,
+      "Name": "SystemAdmin",
+      "AutoritySetType": 1,
+      "PassWord": "E3AFED0047B08059D0FADA10F400C1E5",
+      "UserType": 0,
+      "UserTypeName": "SystemAdmin",
+      "UserExpireDt": "0001-01-01 00:00:00.000",
+      "PasswordExpireDt": "0001-01-01 00:00:00.000",
+      "UserLockDt": "0001-01-01 00:00:00.000",
+      "UserLevel": 0,
+      "Description": null,
+      "CreateTime": "2026-03-05 09:12:03.920",
+      "IsEnableExpire": false,
+      "SecurityAreaNamelist": "",
+      "HistoryPassword": [
+        "202CB962AC59075B964B07152D234B70",
+        "E3AFED0047B08059D0FADA10F400C1E5"
+      ]
+    }
+  ],
+  "IsUserTypeComapted": true,
+  "SecurityAreaCollection": [],
+  "UserTypeCollection": [
+    {
+      "UniqueIdentifier": 1,
+      "Name": "Admin",
+      "NameText": "Admin",
+      "UserTypeLevel": 1,
+      "Description": null,
+      "IsChecked": false
+    },
+    {
+      "UniqueIdentifier": 2,
+      "Name": "Operator",
+      "NameText": "Operator",
+      "UserTypeLevel": 0,
+      "Description": null,
+      "IsChecked": false
+    }
+  ],
+  "PasswordRule": {
+    "InputErrPwdCnt": 0,
+    "LockUserTime": 0.0,
+    "IsSettingPwdStrength": false,
+    "StrengthRegex": null,
+    "HistoryTimes": 0,
+    "PasswordValidDays": 0
+  }
+}

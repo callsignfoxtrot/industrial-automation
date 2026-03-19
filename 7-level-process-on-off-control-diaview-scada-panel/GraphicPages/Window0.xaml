@@ -1,0 +1,294 @@
+﻿<HMIWindow Versions="5" Title="{x:Null}" IsShowGridLine="False" ZIndex="0" Script="" Background="#FFFFFFFF" NamePath="Window0" Fill="{x:Null}" Width="1366" Height="768" Left="0" Top="0" TransformOrigin="0,0" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+	<HMIRectangle ZIndex="0" IsImage="False" FillImage="" Fill="#FFB7DDE8" Opacity="1" Stroke="#FF000000" Versions="5" NamePath="Window0.Rectangle0" Width="716" Height="187" Left="144" Top="318" />
+	<HMILine X1="860" Y1="239" X2="860" Y2="321" ZIndex="1" Stroke="#FF000000" Versions="5" NamePath="Window0.Line1" Width="0" Height="82" Left="860" Top="239" />
+	<HMILine X1="146" Y1="220" X2="146" Y2="321" ZIndex="2" Stroke="#FF000000" Versions="5" NamePath="Window0.Line0" Width="0" Height="101" Left="146" Top="220" />
+	<HMIGroup ZIndex="3" Versions="5" NamePath="Window0.ScrewValve0" Fill="{x:Null}" Width="69" Height="66" Left="170" Top="90" RotateAngle="90" ScaleX="-1" ScaleY="-1">
+		<HMIGroup.Animations>
+			<HMIBlinkAnimation Speed="Normal" ScanTime="500" Expression="Var.valve1inlet" DefaultValue="{x:Null}" />
+		</HMIGroup.Animations>
+		<HMILine X1="35" Y1="12" X2="36" Y2="45" ScaleX="1" ScaleY="1" ZIndex="0" Stroke="#FF000000" StrokeThickness="2" StrokeStartLineCap="Flat" StrokeEndLineCap="Flat" StrokeDashCap="Flat" StrokeLineJoin="Miter" StrokeMiterLimit="10" StrokeDashOffset="0" StrokeDashArray="" Versions="2" NamePath="Window0.ScrewValve0.Line0" IsShow="True" Width="1" Height="33" Left="35" Top="12" RotateAngle="0" />
+		<HMIRectangle ZIndex="1" IsImage="False" FillImage="" Fill="#FFC0C5CD" Opacity="1" Stroke="#FF000000" StrokeThickness="1" StrokeStartLineCap="Flat" StrokeEndLineCap="Flat" StrokeDashCap="Flat" StrokeLineJoin="Miter" StrokeMiterLimit="10" StrokeDashOffset="0" StrokeDashArray="" ProportionX="1" ProportionY="1" HorizontalPartialFillDirection="LeftToRight" VerticalPartialFillDirection="TopToBottom" Versions="2" NamePath="Window0.ScrewValve0.Rectangle0" IsShow="True" Width="34" Height="15" Left="18" Top="0" TransformOrigin="0.5,2.15" RotateAngle="0" ScaleX="0.99999999999999989" ScaleY="1" SkewAngleX="0" SkewAngleY="0" TranslationX="0" TranslationY="0">
+			<HMIRectangle.Animations>
+				<HMIHorizontalFillPercentAnimation HorizontalFillDirection="LeftToRight" MinExpressionValue="0" MaxExpressionValue="100" MinPropertyValue="0" MaxPropertyValue="100" ScanTime="100" Expression="" DefaultValue="{x:Null}" />
+			</HMIRectangle.Animations>
+		</HMIRectangle>
+		<HMIPolygon Points="1.16,27 1,65 35,45.1" ZIndex="2" IsImage="False" FillImage="" Fill="#FFC0C5CD" Opacity="1" Stroke="#FF000000" StrokeThickness="1" StrokeStartLineCap="Flat" StrokeEndLineCap="Flat" StrokeDashCap="Flat" StrokeLineJoin="Miter" StrokeMiterLimit="10" StrokeDashOffset="0" StrokeDashArray="" ProportionX="1" ProportionY="1" HorizontalPartialFillDirection="LeftToRight" VerticalPartialFillDirection="TopToBottom" Versions="2" NamePath="Window0.ScrewValve0.Polygon2" IsShow="True" Width="34" Height="38" Left="1" Top="27" RotateAngle="0" ScaleX="0.99999999999999989" ScaleY="1" SkewAngleX="0" SkewAngleY="0" TranslationX="0" TranslationY="0" />
+		<HMIPolygon Points="35.16,26 35,64 69,44.1" ZIndex="3" IsImage="False" FillImage="" Fill="#FFC0C5CD" Opacity="1" Stroke="#FF000000" StrokeThickness="1" StrokeStartLineCap="Flat" StrokeEndLineCap="Flat" StrokeDashCap="Flat" StrokeLineJoin="Miter" StrokeMiterLimit="10" StrokeDashOffset="0" StrokeDashArray="" ProportionX="1" ProportionY="1" HorizontalPartialFillDirection="LeftToRight" VerticalPartialFillDirection="TopToBottom" Versions="2" NamePath="Window0.ScrewValve0.Polygon3" IsShow="True" Width="34" Height="38" Left="35" Top="26" RotateAngle="180" ScaleX="0.99999999999999989" ScaleY="1" SkewAngleX="-1.4210854715202004E-14" SkewAngleY="0" TranslationX="0" TranslationY="0" />
+	</HMIGroup>
+	<HMIGroup ZIndex="4" Versions="5" NamePath="Window0.Tank0" Fill="{x:Null}" Width="88" Height="77" Left="540" Top="12">
+		<HMIEllipse ZIndex="0" IsImage="False" FillImage="" Opacity="1" Stroke="#00000000" StrokeThickness="1" StrokeStartLineCap="Flat" StrokeEndLineCap="Flat" StrokeDashCap="Flat" StrokeLineJoin="Miter" StrokeMiterLimit="10" StrokeDashOffset="0" StrokeDashArray="" HorizontalPartialFillDirection="LeftToRight" VerticalPartialFillDirection="BottomToTop" Versions="5" NamePath="Window0.Tank0.TankTop0" Width="73.92" Height="21.214285714285715" Left="7" Top="0.10714285714285765" RotateAngle="0" ScaleX="1" ScaleY="1" SkewAngleX="0" SkewAngleY="0">
+			<HMIEllipse.Fill>
+				<RadialGradientBrush Center="0.5,0.5" RadiusX="0.7" RadiusY="0.7" GradientOrigin="0.5,0.5">
+					<RadialGradientBrush.GradientStops>
+						<GradientStop Color="#FFFFFFFF" Offset="0" />
+						<GradientStop Color="#FFFFFFFF" Offset="0" />
+						<GradientStop Color="#FF333333" Offset="1" />
+					</RadialGradientBrush.GradientStops>
+				</RadialGradientBrush>
+			</HMIEllipse.Fill>
+		</HMIEllipse>
+		<HMIRectangle ZIndex="1" IsImage="False" FillImage="" Opacity="1" Stroke="#00000000" StrokeThickness="1" StrokeStartLineCap="Flat" StrokeEndLineCap="Flat" StrokeDashCap="Flat" StrokeLineJoin="Miter" StrokeMiterLimit="10" StrokeDashOffset="0" StrokeDashArray="" HorizontalPartialFillDirection="LeftToRight" VerticalPartialFillDirection="BottomToTop" Versions="5" NamePath="Window0.Tank0.TankBody0" Width="73.92" Height="58.928571428571431" Left="7" Top="9.3928571428571388" RotateAngle="0" ScaleX="1" ScaleY="1" SkewAngleX="0" SkewAngleY="0">
+			<HMIRectangle.Fill>
+				<LinearGradientBrush StartPoint="0,0" EndPoint="1,0">
+					<LinearGradientBrush.GradientStops>
+						<GradientStop Color="#FF333333" Offset="0" />
+						<GradientStop Color="#FFFFFFFF" Offset="0.5" />
+						<GradientStop Color="#FF333333" Offset="1" />
+					</LinearGradientBrush.GradientStops>
+				</LinearGradientBrush>
+			</HMIRectangle.Fill>
+		</HMIRectangle>
+		<HMIRectangle ZIndex="2" IsImage="False" FillImage="" Opacity="1" Stroke="#00000000" StrokeThickness="1" StrokeStartLineCap="Flat" StrokeEndLineCap="Flat" StrokeDashCap="Flat" StrokeLineJoin="Miter" StrokeMiterLimit="10" StrokeDashOffset="0" StrokeDashArray="" HorizontalPartialFillDirection="LeftToRight" VerticalPartialFillDirection="BottomToTop" Versions="5" NamePath="Window0.Tank0.TankBottom0" Width="88" Height="10.214285714285714" Left="0" Top="66.892857142857139" RotateAngle="0" ScaleX="1" ScaleY="1" SkewAngleX="0" SkewAngleY="0">
+			<HMIRectangle.Fill>
+				<LinearGradientBrush StartPoint="0,0" EndPoint="1,0">
+					<LinearGradientBrush.GradientStops>
+						<GradientStop Color="#FF333333" Offset="0" />
+						<GradientStop Color="#FFFFFFFF" Offset="0.5" />
+						<GradientStop Color="#FF333333" Offset="1" />
+					</LinearGradientBrush.GradientStops>
+				</LinearGradientBrush>
+			</HMIRectangle.Fill>
+		</HMIRectangle>
+		<HMIRectangle ZIndex="3" IsImage="False" FillImage="" Fill="#FF333333" Opacity="1" Stroke="#FF000000" VerticalPartialFillDirection="BottomToTop" Versions="5" NamePath="Window0.Tank0.LiquidLevel" Width="5.28" Height="56.571428571428569" Left="59.98" Top="10" RotateAngle="0" ScaleX="1" ScaleY="1" SkewAngleX="0" SkewAngleY="0">
+			<HMIRectangle.Animations>
+				<HMIFillAnimation ScanTime="300" Expression="Var.level" DefaultValue="{x:Null}">
+					<HMIFillAnimation.ExpressionTable>
+						<HMIDiscreteItemCollection>
+							<HMIDiscreteItem ExpressionValue="0" Operate="EqualTo">
+								<HMIDiscreteItem.Value>
+									<HMIImageBrush Path="" BrushValue="#FF333333" />
+								</HMIDiscreteItem.Value>
+							</HMIDiscreteItem>
+							<HMIDiscreteItem ExpressionValue="1" Operate="GreaterThanOrEqualTo">
+								<HMIDiscreteItem.Value>
+									<HMIImageBrush Path="" BrushValue="#FF479ED5" />
+								</HMIDiscreteItem.Value>
+							</HMIDiscreteItem>
+						</HMIDiscreteItemCollection>
+					</HMIFillAnimation.ExpressionTable>
+				</HMIFillAnimation>
+				<HMIVerticalFillPercentAnimation VerticalFillDirection="BottomToTop" MinExpressionValue="0" MaxExpressionValue="100" MinPropertyValue="0" MaxPropertyValue="100" ScanTime="100" Expression="" DefaultValue="{x:Null}" />
+			</HMIRectangle.Animations>
+		</HMIRectangle>
+	</HMIGroup>
+	<HMIGroup ZIndex="5" Versions="5" NamePath="Window0.ScrewValve1" Fill="{x:Null}" Width="69" Height="66" Left="560" Top="202" RotateAngle="-90" ScaleX="1" ScaleY="-1">
+		<HMIGroup.Animations>
+			<HMIBlinkAnimation Speed="Normal" ScanTime="500" Expression="Var.outletvalve" DefaultValue="{x:Null}" />
+		</HMIGroup.Animations>
+		<HMILine X1="35" Y1="12" X2="36" Y2="45" ScaleX="1" ScaleY="1" ZIndex="0" Stroke="#FF000000" StrokeThickness="2" StrokeStartLineCap="Flat" StrokeEndLineCap="Flat" StrokeDashCap="Flat" StrokeLineJoin="Miter" StrokeMiterLimit="10" StrokeDashOffset="0" StrokeDashArray="" Versions="5" NamePath="Window0.ScrewValve1.Line0" IsShow="True" Width="1" Height="33" Left="35" Top="12" RotateAngle="0" />
+		<HMIRectangle ZIndex="1" IsImage="False" FillImage="" Fill="#FFC0C5CD" Opacity="1" Stroke="#FF000000" StrokeThickness="1" StrokeStartLineCap="Flat" StrokeEndLineCap="Flat" StrokeDashCap="Flat" StrokeLineJoin="Miter" StrokeMiterLimit="10" StrokeDashOffset="0" StrokeDashArray="" ProportionX="1" ProportionY="1" HorizontalPartialFillDirection="LeftToRight" VerticalPartialFillDirection="TopToBottom" Versions="5" NamePath="Window0.ScrewValve1.Rectangle0" IsShow="True" Width="34" Height="15" Left="18" Top="0" TransformOrigin="0.5,2.15" RotateAngle="0" ScaleX="0.99999999999999989" ScaleY="1" SkewAngleX="0" SkewAngleY="0" TranslationX="0" TranslationY="0">
+			<HMIRectangle.Animations>
+				<HMIHorizontalFillPercentAnimation HorizontalFillDirection="LeftToRight" MinExpressionValue="0" MaxExpressionValue="100" MinPropertyValue="0" MaxPropertyValue="100" ScanTime="100" Expression="" DefaultValue="{x:Null}" />
+			</HMIRectangle.Animations>
+		</HMIRectangle>
+		<HMIPolygon Points="1.16,27 1,65 35,45.1" ZIndex="2" IsImage="False" FillImage="" Fill="#FFC0C5CD" Opacity="1" Stroke="#FF000000" StrokeThickness="1" StrokeStartLineCap="Flat" StrokeEndLineCap="Flat" StrokeDashCap="Flat" StrokeLineJoin="Miter" StrokeMiterLimit="10" StrokeDashOffset="0" StrokeDashArray="" ProportionX="1" ProportionY="1" HorizontalPartialFillDirection="LeftToRight" VerticalPartialFillDirection="TopToBottom" Versions="5" NamePath="Window0.ScrewValve1.Polygon2" IsShow="True" Width="34" Height="38" Left="1" Top="27" RotateAngle="0" ScaleX="0.99999999999999989" ScaleY="1" SkewAngleX="0" SkewAngleY="0" TranslationX="0" TranslationY="0" />
+		<HMIPolygon Points="35.16,26 35,64 69,44.1" ZIndex="3" IsImage="False" FillImage="" Fill="#FFC0C5CD" Opacity="1" Stroke="#FF000000" StrokeThickness="1" StrokeStartLineCap="Flat" StrokeEndLineCap="Flat" StrokeDashCap="Flat" StrokeLineJoin="Miter" StrokeMiterLimit="10" StrokeDashOffset="0" StrokeDashArray="" ProportionX="1" ProportionY="1" HorizontalPartialFillDirection="LeftToRight" VerticalPartialFillDirection="TopToBottom" Versions="5" NamePath="Window0.ScrewValve1.Polygon3" IsShow="True" Width="34" Height="38" Left="35" Top="26" RotateAngle="180" ScaleX="0.99999999999999989" ScaleY="1" SkewAngleX="-1.4210854715202004E-14" SkewAngleY="0" TranslationX="0" TranslationY="0" />
+	</HMIGroup>
+	<HMIPipe PipeWidth="30" ForwardFlow="True" Points="211,264 211,157" ZIndex="6" Versions="5" NamePath="Window0.Pipe0" Width="3" Height="107" Left="211" Top="157" ScaleX="-1" ScaleY="1">
+		<HMIPipe.Animations>
+			<HMIFlowingStartStopAnimation IsFlowing="True" FlowingSpeed="MediumSpeed" ScanTime="500" Expression="Var.pump" DefaultValue="{x:Null}" />
+		</HMIPipe.Animations>
+	</HMIPipe>
+	<HMIPipe PipeWidth="30" ForwardFlow="True" Points="212,90 212,50 550,50" ZIndex="7" Versions="5" NamePath="Window0.Pipe1" Width="338" Height="40" Left="212" Top="50">
+		<HMIPipe.Animations>
+			<HMIFlowingStartStopAnimation IsFlowing="True" FlowingSpeed="MediumSpeed" ScanTime="500" Expression="Var.pump" DefaultValue="{x:Null}" />
+		</HMIPipe.Animations>
+	</HMIPipe>
+	<HMIPipe PipeWidth="30" ForwardFlow="True" Points="586,83 586,199" ZIndex="8" Versions="5" NamePath="Window0.Pipe2" Width="1" Height="116" Left="586" Top="83">
+		<HMIPipe.Animations>
+			<HMIFlowingStartStopAnimation IsFlowing="True" FlowingSpeed="MediumSpeed" ScanTime="500" Expression="Var.valve1inlet" DefaultValue="{x:Null}" />
+		</HMIPipe.Animations>
+	</HMIPipe>
+	<HMIPipe PipeWidth="30" ForwardFlow="True" Points="582,269 582,309" ZIndex="9" Versions="5" NamePath="Window0.Pipe3" Width="1" Height="40" Left="582" Top="269">
+		<HMIPipe.Animations>
+			<HMIFlowingStartStopAnimation IsFlowing="True" FlowingSpeed="MediumSpeed" ScanTime="500" Expression="Var.valve1inlet" DefaultValue="{x:Null}" />
+		</HMIPipe.Animations>
+	</HMIPipe>
+	<HMITextBox Text="" HorizontalContentAlignment="Left" VerticalContentAlignment="Top" TextWrapping="NoWrap" AcceptsReturn="False" ZIndex="10" IsBackgroundImage="False" BackgroundImage="" Background="#FFFFFFFF" Focusable="False" Versions="5" NamePath="Window0.TextBox0" Fill="{x:Null}" Width="100" Height="22" Left="626" Top="18">
+		<HMITextBox.Animations>
+			<HMIAnalogValueDisplayAnimation DecimalDigits="2" IntegerDigits="1" IsThousandsSeperator="False" ScanTime="300" Expression="Var.level" DefaultValue="{x:Null}" />
+		</HMITextBox.Animations>
+	</HMITextBox>
+	<HMILabel Text="ONOFFLIQ&#xD;&#xA;" HorizontalContentAlignment="Left" VerticalContentAlignment="Top" ZIndex="11" Background="#00FFFFFF" FontFamily="Segoe UI" FontSize="12" FontStretch="Normal" FontStyle="Normal" FontWeight="SemiBold" Focusable="False" Versions="5" NamePath="Window0.Label0" Fill="{x:Null}" Width="148" Height="29" Left="4" Top="10" />
+	<HMILabel Text="TANKLEVEL" HorizontalContentAlignment="Left" VerticalContentAlignment="Top" ZIndex="12" Background="#00FFFFFF" Focusable="False" Versions="5" NamePath="Window0.Label1" Fill="{x:Null}" Width="100" Height="26" Left="474" Top="2" />
+	<HMIButton Content="START&#xD;&#xA;" IsTriggerOpen="False" AccountCheck="None" ZIndex="13" IsBackgroundImage="False" BackgroundImage="" Background="#FFDB0909" Focusable="False" Versions="5" NamePath="Window0.Button0" Fill="{x:Null}" Width="80" Height="26" Left="2" Top="65">
+		<HMIButton.Actions>
+			<HMIEvent Script="if var.start=True then &#xD;&#xA;    var.start=False &#xD;&#xA;    else&#xD;&#xA;    var.start=True&#xD;&#xA;End if" EventName="MouseLeftButtonDown" Expression="if var.start=True then" />
+		</HMIButton.Actions>
+	</HMIButton>
+	<HMIButton Content="STOP" IsTriggerOpen="False" AccountCheck="None" ZIndex="14" IsBackgroundImage="False" BackgroundImage="" Background="#FFC72424" Focusable="False" Versions="5" NamePath="Window0.Button1" Fill="{x:Null}" Width="80" Height="26" Left="2" Top="111">
+		<HMIButton.Actions>
+			<HMIEvent Script="if var.start=True then &#xD;&#xA;    var.stop=False&#xD;&#xA;    Else&#xD;&#xA;    var.stop=True&#xD;&#xA;    &#xD;&#xA;End if" EventName="MouseLeftButtonDown" Expression="if var.start=True then" />
+		</HMIButton.Actions>
+	</HMIButton>
+	<HMIGroup ZIndex="15" Versions="5" NamePath="Window0.Pump0" Fill="{x:Null}" Width="67.5" Height="105.5" Left="201" Top="241" RotateAngle="90" ScaleX="1" ScaleY="1">
+		<HMIRectangle ZIndex="0" IsImage="False" FillImage="" Opacity="1" Stroke="#FF000000" StrokeThickness="1" StrokeStartLineCap="Flat" StrokeEndLineCap="Flat" StrokeDashCap="Flat" StrokeLineJoin="Miter" StrokeMiterLimit="10" StrokeDashOffset="0" StrokeDashArray="" ProportionX="1" ProportionY="1" HorizontalPartialFillDirection="LeftToRight" VerticalPartialFillDirection="TopToBottom" Versions="2" NamePath="Window0.Pump0.Rectangle0" IsShow="True" Width="4.3589743589743595" Height="54.0258064516129" Left="63.820512820512818" Top="0.012903225806450536" RotateAngle="0" ScaleX="1" ScaleY="0.99999999999999978" SkewAngleX="0" SkewAngleY="0" TranslationX="0" TranslationY="0">
+			<HMIRectangle.Fill>
+				<LinearGradientBrush StartPoint="0.5,0" EndPoint="0.5,1" MappingMode="RelativeToBoundingBox" SpreadMethod="Pad" Opacity="1">
+					<LinearGradientBrush.GradientStops>
+						<GradientStop Color="#FF86898F" Offset="0.96666666666666667" />
+						<GradientStop Color="#FF86898F" Offset="0.02" />
+						<GradientStop Color="#FFDEE2E7" Offset="0.53333333333333333" />
+					</LinearGradientBrush.GradientStops>
+				</LinearGradientBrush>
+			</HMIRectangle.Fill>
+		</HMIRectangle>
+		<HMIRectangle ZIndex="1" IsImage="False" FillImage="" Opacity="1" Stroke="#FF000000" StrokeThickness="1" StrokeStartLineCap="Flat" StrokeEndLineCap="Flat" StrokeDashCap="Flat" StrokeLineJoin="Miter" StrokeMiterLimit="10" StrokeDashOffset="0" StrokeDashArray="" ProportionX="1" ProportionY="1" HorizontalPartialFillDirection="LeftToRight" VerticalPartialFillDirection="TopToBottom" Versions="2" NamePath="Window0.Pump0.Rectangle1" IsShow="True" Width="33.128205128205131" Height="34.877419354838707" Left="30.57692307692308" Top="9.51290322580645" RotateAngle="180" ScaleX="1" ScaleY="0.99999999999999978" SkewAngleX="-1.4210854715202004E-14" SkewAngleY="0" TranslationX="0" TranslationY="0">
+			<HMIRectangle.Fill>
+				<LinearGradientBrush StartPoint="0.5,0" EndPoint="0.5,1" MappingMode="RelativeToBoundingBox" SpreadMethod="Pad" Opacity="1">
+					<LinearGradientBrush.GradientStops>
+						<GradientStop Color="#FF86898F" Offset="0.96666666666666667" />
+						<GradientStop Color="#FF86898F" Offset="0.02" />
+						<GradientStop Color="#FFDEE2E7" Offset="0.53333333333333333" />
+					</LinearGradientBrush.GradientStops>
+				</LinearGradientBrush>
+			</HMIRectangle.Fill>
+		</HMIRectangle>
+		<HMIRectangle ZIndex="2" IsImage="False" FillImage="" Opacity="1" Stroke="#FF000000" StrokeThickness="1" StrokeStartLineCap="Flat" StrokeEndLineCap="Flat" StrokeDashCap="Flat" StrokeLineJoin="Miter" StrokeMiterLimit="10" StrokeDashOffset="0" StrokeDashArray="" ProportionX="1" ProportionY="1" HorizontalPartialFillDirection="LeftToRight" VerticalPartialFillDirection="TopToBottom" Versions="2" NamePath="Window0.Pump0.Rectangle2" IsShow="True" Width="4.3589743589743595" Height="54.0258064516129" Left="0.17948717948717974" Top="51.987096774193546" RotateAngle="0" ScaleX="1" ScaleY="0.99999999999999978" SkewAngleX="0" SkewAngleY="0" TranslationX="0" TranslationY="0">
+			<HMIRectangle.Fill>
+				<LinearGradientBrush StartPoint="0.5,0" EndPoint="0.5,1" MappingMode="RelativeToBoundingBox" SpreadMethod="Pad" Opacity="1">
+					<LinearGradientBrush.GradientStops>
+						<GradientStop Color="#FF86898F" Offset="0.96666666666666667" />
+						<GradientStop Color="#FF86898F" Offset="0.02" />
+						<GradientStop Color="#FFDEE2E7" Offset="0.53333333333333333" />
+					</LinearGradientBrush.GradientStops>
+				</LinearGradientBrush>
+			</HMIRectangle.Fill>
+		</HMIRectangle>
+		<HMIRectangle ZIndex="3" IsImage="False" FillImage="" Opacity="1" Stroke="#FF000000" StrokeThickness="1" StrokeStartLineCap="Flat" StrokeEndLineCap="Flat" StrokeDashCap="Flat" StrokeLineJoin="Miter" StrokeMiterLimit="10" StrokeDashOffset="0" StrokeDashArray="" ProportionX="1" ProportionY="1" HorizontalPartialFillDirection="LeftToRight" VerticalPartialFillDirection="TopToBottom" Versions="2" NamePath="Window0.Pump0.Rectangle3" IsShow="True" Width="33.128205128205131" Height="34.877419354838707" Left="4.4230769230769234" Top="60.803225806451607" RotateAngle="0" ScaleX="1" ScaleY="0.99999999999999978" SkewAngleX="0" SkewAngleY="0" TranslationX="0" TranslationY="0">
+			<HMIRectangle.Fill>
+				<LinearGradientBrush StartPoint="0.5,0" EndPoint="0.5,1" MappingMode="RelativeToBoundingBox" SpreadMethod="Pad" Opacity="1">
+					<LinearGradientBrush.GradientStops>
+						<GradientStop Color="#FF86898F" Offset="0.96666666666666667" />
+						<GradientStop Color="#FF86898F" Offset="0.02" />
+						<GradientStop Color="#FFDEE2E7" Offset="0.53333333333333333" />
+					</LinearGradientBrush.GradientStops>
+				</LinearGradientBrush>
+			</HMIRectangle.Fill>
+		</HMIRectangle>
+		<HMIEllipse ZIndex="4" IsImage="False" FillImage="" Opacity="1" Stroke="#FF000000" StrokeThickness="1" StrokeStartLineCap="Flat" StrokeEndLineCap="Flat" StrokeDashCap="Flat" StrokeLineJoin="Miter" StrokeMiterLimit="10" StrokeDashOffset="0" StrokeDashArray="" ProportionX="1" ProportionY="1" HorizontalPartialFillDirection="LeftToRight" VerticalPartialFillDirection="TopToBottom" Versions="2" NamePath="Window0.Pump0.Circle0" IsShow="True" Width="44.46153846153846" Height="87.535483870967738" Left="12.435897435897438" Top="8.65806451612903" RotateAngle="0" ScaleX="1" ScaleY="0.99999999999999978" SkewAngleX="0" SkewAngleY="0" TranslationX="0" TranslationY="0">
+			<HMIEllipse.Fill>
+				<RadialGradientBrush Center="0.5,0.5" RadiusX="0.5" RadiusY="0.5" GradientOrigin="0.5,0.5" ColorInterpolationMode="SRgbLinearInterpolation" MappingMode="RelativeToBoundingBox" SpreadMethod="Pad" Opacity="1">
+					<RadialGradientBrush.GradientStops>
+						<GradientStop Color="#FF9E9E9E" Offset="0.96666666666666667" />
+						<GradientStop Color="#FFDEDEDE" Offset="0.8" />
+					</RadialGradientBrush.GradientStops>
+				</RadialGradientBrush>
+			</HMIEllipse.Fill>
+		</HMIEllipse>
+		<HMIEllipse ZIndex="5" IsImage="False" FillImage="" Opacity="1" Stroke="#FF000000" StrokeThickness="0" StrokeStartLineCap="Flat" StrokeEndLineCap="Flat" StrokeDashCap="Flat" StrokeLineJoin="Miter" StrokeMiterLimit="10" StrokeDashOffset="0" StrokeDashArray="" ProportionX="1" ProportionY="1" HorizontalPartialFillDirection="LeftToRight" VerticalPartialFillDirection="TopToBottom" Versions="2" NamePath="Window0.Pump0.Circle1" IsShow="True" Width="35.307692307692307" Height="69.070967741935476" Left="16.717948717948715" Top="18.5" RotateAngle="0" ScaleX="1" ScaleY="0.99999999999999978" SkewAngleX="0" SkewAngleY="0" TranslationX="0" TranslationY="0">
+			<HMIEllipse.Fill>
+				<RadialGradientBrush Center="0.5,0.5" RadiusX="0.5" RadiusY="0.5" GradientOrigin="0.5,0.5" ColorInterpolationMode="SRgbLinearInterpolation" MappingMode="RelativeToBoundingBox" SpreadMethod="Pad" Opacity="1">
+					<RadialGradientBrush.GradientStops>
+						<GradientStop Color="#FFAAAAAA" Offset="0.89333333333333331" />
+						<GradientStop Color="#FFBBBBBB" Offset="0.8" />
+					</RadialGradientBrush.GradientStops>
+				</RadialGradientBrush>
+			</HMIEllipse.Fill>
+		</HMIEllipse>
+		<HMIEllipse ZIndex="6" IsImage="False" FillImage="" Fill="#FFDE0808" Opacity="1" Stroke="#FF000000" StrokeThickness="1" StrokeStartLineCap="Flat" StrokeEndLineCap="Flat" StrokeDashCap="Flat" StrokeLineJoin="Miter" StrokeMiterLimit="10" StrokeDashOffset="0" StrokeDashArray="" ProportionX="1" ProportionY="1" HorizontalPartialFillDirection="LeftToRight" VerticalPartialFillDirection="TopToBottom" Versions="2" NamePath="Window0.Pump0.Wheel0" IsShow="True" Width="29.641025641025642" Height="56.761290322580642" Left="19.435897435897438" Top="24.5" RotateAngle="0" ScaleX="1" ScaleY="0.99999999999999978" SkewAngleX="0" SkewAngleY="0" TranslationX="0" TranslationY="0">
+			<HMIEllipse.Animations>
+				<HMIFillAnimation ScanTime="300" Expression="Var.pump" DefaultValue="{x:Null}">
+					<HMIFillAnimation.ExpressionTable>
+						<HMIDiscreteItemCollection>
+							<HMIDiscreteItem ExpressionValue="0" Operate="EqualTo">
+								<HMIDiscreteItem.Value>
+									<HMIImageBrush Path="" BrushValue="#FFFF0000" />
+								</HMIDiscreteItem.Value>
+							</HMIDiscreteItem>
+							<HMIDiscreteItem ExpressionValue="1" Operate="EqualTo">
+								<HMIDiscreteItem.Value>
+									<HMIImageBrush Path="" BrushValue="#FF00FF00" />
+								</HMIDiscreteItem.Value>
+							</HMIDiscreteItem>
+						</HMIDiscreteItemCollection>
+					</HMIFillAnimation.ExpressionTable>
+				</HMIFillAnimation>
+			</HMIEllipse.Animations>
+		</HMIEllipse>
+		<HMIGroup ZIndex="7" Versions="5" NamePath="Window0.Pump0.Fan" Fill="{x:Null}" Width="25.717948717948719" Height="52.658064516129031" Left="21.217948717948715" Top="26.5" RotateAngle="0" ScaleX="1" ScaleY="1" SkewAngleX="0" SkewAngleY="0">
+			<HMIGroup.Animations>
+				<HMIRotateStartStopAnimation RotateSpeed="100" IsClockWiseRotate="True" RotateAngle="5" IsRotate="True" ScanTime="200" Expression="" DefaultValue="{x:Null}" />
+			</HMIGroup.Animations>
+			<HMIPolygon Points="16.06,20.4 15.37,20.27 14.75,20 14.55,22 14.48,23.33 14.21,24.67 14.14,26 14.07,27.33 14,28.67 14.41,30 14.34,31.33 14.69,32 15.44,33.33 15.71,33.6 16.13,34 16.81,33.47 26,26.67 16.74,20.13" ZIndex="0" IsImage="False" FillImage="" Opacity="1" Stroke="#FF000000" StrokeThickness="1" StrokeStartLineCap="Flat" StrokeEndLineCap="Flat" StrokeDashCap="Flat" StrokeLineJoin="Miter" StrokeMiterLimit="10" StrokeDashOffset="0" StrokeDashArray="" ProportionX="1" ProportionY="1" HorizontalPartialFillDirection="LeftToRight" VerticalPartialFillDirection="TopToBottom" Versions="2" NamePath="Window0.Pump0.Fan.Polygon0" IsShow="True" Width="12.338983050847457" Height="14.454545454545455" Left="13.83050847457627" Top="20.188311688311689" RotateAngle="180" ScaleX="0.99999999999999978" ScaleY="0.99999999999999978" SkewAngleX="-1.4210854715202004E-14" SkewAngleY="0" TranslationX="0" TranslationY="0">
+				<HMIPolygon.Fill>
+					<LinearGradientBrush StartPoint="0.5,0" EndPoint="0.5,1" MappingMode="RelativeToBoundingBox" SpreadMethod="Pad" Opacity="1">
+						<LinearGradientBrush.GradientStops>
+							<GradientStop Color="#FF5E6672" Offset="0.96666666666666667" />
+							<GradientStop Color="#FFEAEAEA" Offset="0.02" />
+						</LinearGradientBrush.GradientStops>
+					</LinearGradientBrush>
+				</HMIPolygon.Fill>
+			</HMIPolygon>
+			<HMIPolygon Points="10.06,33.4 9.37,33.27 9.1,33 8.55,35 8.48,36.33 8.21,37.67 8.14,39 8.07,40.33 8,41.67 8.41,43 8.34,44.33 9.03,45 9.44,46.33 9.71,46.6 10.13,47 10.81,46.47 20,39.67 10.74,33.13" ZIndex="1" IsImage="False" FillImage="" Opacity="1" Stroke="#FF000000" StrokeThickness="1" StrokeStartLineCap="Flat" StrokeEndLineCap="Flat" StrokeDashCap="Flat" StrokeLineJoin="Miter" StrokeMiterLimit="10" StrokeDashOffset="0" StrokeDashArray="" ProportionX="1" ProportionY="1" HorizontalPartialFillDirection="LeftToRight" VerticalPartialFillDirection="TopToBottom" Versions="2" NamePath="Window0.Pump0.Fan.Polygon1" IsShow="True" Width="12.338983050847457" Height="14.454545454545455" Left="7.6610169491525433" Top="33.266233766233768" RotateAngle="-90" ScaleX="2.0367413177539762" ScaleY="0.4909803671596123" SkewAngleX="-1.4210854715202004E-14" SkewAngleY="0" TranslationX="0" TranslationY="0">
+				<HMIPolygon.Fill>
+					<LinearGradientBrush StartPoint="0.5,0" EndPoint="0.5,1" MappingMode="RelativeToBoundingBox" SpreadMethod="Pad" Opacity="1">
+						<LinearGradientBrush.GradientStops>
+							<GradientStop Color="#FF5E6672" Offset="0.96666666666666667" />
+							<GradientStop Color="#FFEAEAEA" Offset="0.02" />
+						</LinearGradientBrush.GradientStops>
+					</LinearGradientBrush>
+				</HMIPolygon.Fill>
+			</HMIPolygon>
+			<HMIPolygon Points="9.05,8.27 8.78,8 8.1,9.35 7.64,10.03 7.62,11.39 7.55,12.74 7.07,14.1 7,14.9 7.48,16.12 7.41,17.48 7.34,18.83 8.03,19.51 8.37,20.32 8.71,21 9.12,20.86 9.74,20.19 20,14.77 10.08,8.14" ZIndex="2" IsImage="False" FillImage="" Opacity="1" Stroke="#FF000000" StrokeThickness="1" StrokeStartLineCap="Flat" StrokeEndLineCap="Flat" StrokeDashCap="Flat" StrokeLineJoin="Miter" StrokeMiterLimit="10" StrokeDashOffset="0" StrokeDashArray="" ProportionX="1" ProportionY="1" HorizontalPartialFillDirection="LeftToRight" VerticalPartialFillDirection="TopToBottom" Versions="2" NamePath="Window0.Pump0.Fan.Polygon2" IsShow="True" Width="13.220338983050848" Height="13.077922077922079" Left="7.16101694915254" Top="7.6103896103896105" RotateAngle="90" ScaleX="2.0367413177539762" ScaleY="0.4909803671596123" SkewAngleX="-1.4210854715202004E-14" SkewAngleY="0" TranslationX="0" TranslationY="0">
+				<HMIPolygon.Fill>
+					<LinearGradientBrush StartPoint="0.5,0" EndPoint="0.5,1" MappingMode="RelativeToBoundingBox" SpreadMethod="Pad" Opacity="1">
+						<LinearGradientBrush.GradientStops>
+							<GradientStop Color="#FF5E6672" Offset="0.96666666666666667" />
+							<GradientStop Color="#FFEAEAEA" Offset="0.02" />
+						</LinearGradientBrush.GradientStops>
+					</LinearGradientBrush>
+				</HMIPolygon.Fill>
+			</HMIPolygon>
+			<HMIPolygon Points="3.05,21.27 2.78,21 2.1,22.35 1.64,23.03 1.62,24.39 1.55,25.74 1.07,27.1 1,27.9 1.48,29.12 1.41,30.48 1.34,31.83 2.03,32.51 2.37,33.32 2.71,34 3.12,33.86 3.74,33.19 14,27.77 4.08,21.14" ZIndex="3" IsImage="False" FillImage="" Opacity="1" Stroke="#FF000000" StrokeThickness="1" StrokeStartLineCap="Flat" StrokeEndLineCap="Flat" StrokeDashCap="Flat" StrokeLineJoin="Miter" StrokeMiterLimit="10" StrokeDashOffset="0" StrokeDashArray="" ProportionX="1" ProportionY="1" HorizontalPartialFillDirection="LeftToRight" VerticalPartialFillDirection="TopToBottom" Versions="2" NamePath="Window0.Pump0.Fan.Polygon3" IsShow="True" Width="13.220338983050848" Height="13.077922077922079" Left="0.55084745762711762" Top="20.688311688311689" RotateAngle="0" ScaleX="0.99999999999999978" ScaleY="0.99999999999999978" SkewAngleX="0" SkewAngleY="0" TranslationX="0" TranslationY="0">
+				<HMIPolygon.Fill>
+					<LinearGradientBrush StartPoint="0.5,0" EndPoint="0.5,1" MappingMode="RelativeToBoundingBox" SpreadMethod="Pad" Opacity="1">
+						<LinearGradientBrush.GradientStops>
+							<GradientStop Color="#FF5E6672" Offset="0.96666666666666667" />
+							<GradientStop Color="#FFEAEAEA" Offset="0.02" />
+						</LinearGradientBrush.GradientStops>
+					</LinearGradientBrush>
+				</HMIPolygon.Fill>
+			</HMIPolygon>
+			<HMIEllipse ZIndex="4" IsImage="False" FillImage="" Opacity="1" Stroke="#FF000000" StrokeThickness="1" StrokeStartLineCap="Flat" StrokeEndLineCap="Flat" StrokeDashCap="Flat" StrokeLineJoin="Miter" StrokeMiterLimit="10" StrokeDashOffset="0" StrokeDashArray="" ProportionX="1" ProportionY="1" HorizontalPartialFillDirection="LeftToRight" VerticalPartialFillDirection="TopToBottom" Versions="2" NamePath="Window0.Pump0.Fan.Circle2" IsShow="True" Width="2.6440677966101696" Height="5.5064935064935066" Left="12.14677966101695" Top="24.641038961038959" TransformOrigin="0.54,0.28" RotateAngle="0" ScaleX="0.99999999999999978" ScaleY="0.99999999999999978" SkewAngleX="0" SkewAngleY="0" TranslationX="0" TranslationY="0">
+				<HMIEllipse.Fill>
+					<RadialGradientBrush Center="0.5,0.5" RadiusX="0.5" RadiusY="0.5" GradientOrigin="0.5,0.5" ColorInterpolationMode="SRgbLinearInterpolation" MappingMode="RelativeToBoundingBox" SpreadMethod="Pad" Opacity="1">
+						<RadialGradientBrush.GradientStops>
+							<GradientStop Color="#FF757575" Offset="0.96666666666666667" />
+							<GradientStop Color="#FFE6EEF9" Offset="0.026666666666666668" />
+							<GradientStop Color="#FFCDCDCD" Offset="0.40666666666666668" />
+							<GradientStop Color="#FFA5A7AA" Offset="0.74" />
+						</RadialGradientBrush.GradientStops>
+					</RadialGradientBrush>
+				</HMIEllipse.Fill>
+			</HMIEllipse>
+		</HMIGroup>
+	</HMIGroup>
+	<HMIGroup ZIndex="16" Versions="5" NamePath="Window0.PowerSwitch0" Fill="{x:Null}" Width="80" Height="66" Left="14" Top="165">
+		<HMIGroup.Actions>
+			<HMIEvent Script="HMICmd.ExitApplication()'Digital'" EventName="MouseLeftButtonDown" Expression="HMICmd.ExitApplication()'Digital'" />
+		</HMIGroup.Actions>
+		<HMIEllipse ZIndex="0" IsImage="False" FillImage="" Fill="#FFECECD8" Opacity="1" Stroke="#FF000000" HorizontalPartialFillDirection="LeftToRight" VerticalPartialFillDirection="BottomToTop" Versions="2" NamePath="Window0.PowerSwitch0.Ellipse0" Width="80" Height="66" Left="0" Top="0" RotateAngle="0" ScaleX="1" ScaleY="1" SkewAngleX="0" SkewAngleY="0" TranslationX="0" TranslationY="0" />
+		<HMIArc StartAngle="-43.250859045648305" SweepAngle="268.25085904564833" ZIndex="1" Stroke="#FFA89B9B" StrokeThickness="4" StrokeStartLineCap="Flat" StrokeEndLineCap="Flat" StrokeDashCap="Flat" StrokeLineJoin="Miter" StrokeMiterLimit="10" StrokeDashOffset="0" StrokeDashArray="" Versions="2" NamePath="Window0.PowerSwitch0.Arc0" Width="47.272727272727273" Height="41.048780487804883" Left="16.5" Top="12.09756097560976" RotateAngle="0" ScaleX="1" ScaleY="1" SkewAngleX="0" SkewAngleY="0" TranslationX="0" TranslationY="0" />
+		<HMIRectangle ZIndex="2" IsImage="False" FillImage="" Fill="#FF00FF00" Opacity="1" Stroke="#FF000000" HorizontalPartialFillDirection="LeftToRight" VerticalPartialFillDirection="BottomToTop" Versions="2" NamePath="Window0.PowerSwitch0.IndicatorLight0" Width="13.636363636363637" Height="34.609756097560975" Left="33.454545454545453" Top="6.2439024390243922" RotateAngle="0" ScaleX="1" ScaleY="1" SkewAngleX="0" SkewAngleY="0" TranslationX="0" TranslationY="0">
+			<HMIRectangle.Animations>
+				<HMIFillAnimation ScanTime="300" Expression="" DefaultValue="{x:Null}">
+					<HMIFillAnimation.ExpressionTable>
+						<HMIDiscreteItemCollection>
+							<HMIDiscreteItem ExpressionValue="0" Operate="EqualTo">
+								<HMIDiscreteItem.Value>
+									<HMIImageBrush Path="" BrushValue="#FF808080" />
+								</HMIDiscreteItem.Value>
+							</HMIDiscreteItem>
+							<HMIDiscreteItem ExpressionValue="1" Operate="EqualTo">
+								<HMIDiscreteItem.Value>
+									<HMIImageBrush Path="" BrushValue="#FF00FF00" />
+								</HMIDiscreteItem.Value>
+							</HMIDiscreteItem>
+						</HMIDiscreteItemCollection>
+					</HMIFillAnimation.ExpressionTable>
+				</HMIFillAnimation>
+			</HMIRectangle.Animations>
+		</HMIRectangle>
+	</HMIGroup>
+</HMIWindow>

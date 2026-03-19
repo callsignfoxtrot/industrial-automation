@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <protocols isConverted="false">
+    <log warnItem="false" readItem="false" sendByte="false" writeItem="false" receiveByte="false" />
+    <protocol name="Simulator" type="Simulator" brand="Simulator" modelType="Simulator">
+      <channel name="Channel0" type="Simulator">
+        <device id="Device0" deivceType="SimulatorDevice" deviceName="Device0" stationAddress="1" isInitialStart="true">
+          <timeParameter scanTime="50" replyTimeout="3000" retryTimes="3" reconnectDelay="30" reconnectTime="0" />
+          <deviceParam />
+        </device>
+        <conParam>
+          <para paraName="GUID" paraValue="10b665f1-5b5f-4a55-ab43-bd1a1ecf7970" />
+        </conParam>
+      </channel>
+    </protocol>
+  </protocols>
+</configuration>

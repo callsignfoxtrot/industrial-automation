@@ -1,0 +1,63 @@
+﻿{
+  "Config": {
+    "ProviderName": "System.Data.SqlClient",
+    "ConnectionString": "Data Source=(local)\\SQLEXPRESS;Initial Catalog=HistoryDB;Connect Timeout=15;Integrated Security=SSPI;",
+    "ConnectionTimeout": 10,
+    "MasterDbName": "HistoryDB",
+    "StorageTime": 30,
+    "RemainingSpaceWarning": 0
+  },
+  "Rules": {
+    "CycleRules": [
+      {
+        "Name": "s1",
+        "TimeBase": 1,
+        "TimeFactor": 1,
+        "IsEnableAbsoluteTime": true,
+        "AbsoluteTime": "0001-01-01 00:00:00.000",
+        "Description": "Triggers every second"
+      },
+      {
+        "Name": "s10",
+        "TimeBase": 1,
+        "TimeFactor": 10,
+        "IsEnableAbsoluteTime": true,
+        "AbsoluteTime": "0001-01-01 00:00:00.000",
+        "Description": "Triggers every 10 seconds"
+      },
+      {
+        "Name": "s30",
+        "TimeBase": 1,
+        "TimeFactor": 30,
+        "IsEnableAbsoluteTime": true,
+        "AbsoluteTime": "0001-01-01 00:00:00.000",
+        "Description": "Triggers every 30 seconds"
+      },
+      {
+        "Name": "m1",
+        "TimeBase": 2,
+        "TimeFactor": 1,
+        "IsEnableAbsoluteTime": true,
+        "AbsoluteTime": "0001-01-01 00:00:00.000",
+        "Description": "Triggers once per minute"
+      },
+      {
+        "Name": "m30",
+        "TimeBase": 2,
+        "TimeFactor": 30,
+        "IsEnableAbsoluteTime": true,
+        "AbsoluteTime": "0001-01-01 00:00:00.000",
+        "Description": "Triggers every 30 minutes"
+      },
+      {
+        "Name": "h1",
+        "TimeBase": 3,
+        "TimeFactor": 1,
+        "IsEnableAbsoluteTime": true,
+        "AbsoluteTime": "0001-01-01 00:00:00.000",
+        "Description": "Triggers once per hour"
+      }
+    ]
+  },
+  "Records": {}
+}

@@ -1,0 +1,35 @@
+Sub ConditionScript_DataChangedOrTimeout()
+  if var.start=True Then
+  var.pump=True
+  var.stop=False
+end if 
+if var.pump=True and var.level<=60 Then
+    var.level=var.level+0.6
+    var.start=False
+End If 
+
+if var.level=60 Then
+    var.pump=False
+    var.start=False
+    var.valve1inlet=True 
+End If
+
+if var.valve1inlet=True and var.level>=10 Then
+    var.start=False
+    var.level=var.level-0.6
+end If
+
+ if var.level=10 and var.valve1inlet=True then 
+     var.pump=True
+     var.valve1inlet=False
+     var.start=True
+ end If
+ 
+ if var.stop=True Then
+     var.pump=False
+     var.level=0
+     var.valve1inlet=False
+     var.start=False
+ end If
+    
+End Sub
